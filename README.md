@@ -44,7 +44,6 @@ Ce qui me différencie : je ne me contente pas de spécifier, je construis. Et j
 
 <p align="center">📫 Me contacter</p>
 <p align="center"><a href="mailto:edensahile.pro@gmail.com">edensahile.pro@gmail.com</a></p>
-<p align="center"><a href="https://www.linkedin.com/in/edensahile">linkedin.com/in/edensahile</a></p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/edensahile">
