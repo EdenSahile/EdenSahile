@@ -44,17 +44,13 @@ Ce qui me différencie : je ne me contente pas de spécifier, je construis. Et j
 
 <p align="center">📫 Me contacter</p>
 <p align="center"><a href="mailto:edensahile.pro@gmail.com">edensahile.pro@gmail.com</a></p>
-<p align="center">[linkedin.com/in/edensahile](https://www.linkedin.com/in/edensahile)</p>
+<p align="center"><a href="https://www.linkedin.com/in/edensahile">linkedin.com/in/edensahile</a></p>
 
-
-  <div align="center">
-<br>
-
-  <a href="https://www.linkedin.com/in/eden-sahile-99b088112/" target="_blank">
-    <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;"/>
+<div align="center">
+  <a href="https://www.linkedin.com/in/edensahile">
+    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  
-</div> 
+</div>
 
 
 <br/>  
